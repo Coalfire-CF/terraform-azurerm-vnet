@@ -15,7 +15,7 @@ on:
 
 jobs:
   create-release:
-    uses: Coalfire-CF/Actions/.github/workflows/release-please.yml@4bf77d63a87f83265d494f008a5ec01bece2b61a # v1.7.1
+    uses: Coalfire-CF/Actions/.github/workflows/release-please.yml@ed2f18b2b505b44086972d3a782a2820cc1c0fe4 # v1.7.4
     with:
       publish_draft: true
     secrets: inherit
