@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.1.1](https://github.com/Coalfire-CF/terraform-azurerm-vnet/compare/v3.1.0...v3.1.1) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#156](https://github.com/Coalfire-CF/terraform-azurerm-vnet/issues/156)) ([92d2100](https://github.com/Coalfire-CF/terraform-azurerm-vnet/commit/92d2100bc3a2f8a260f2bea86a93495117cdbfb4))
+* **deps:** bump the org-actions group with 7 updates ([#157](https://github.com/Coalfire-CF/terraform-azurerm-vnet/issues/157)) ([d669194](https://github.com/Coalfire-CF/terraform-azurerm-vnet/commit/d66919485e152f7f48f0a5dfae253f277fa007ee))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-vnet/issues/375)) ([#152](https://github.com/Coalfire-CF/terraform-azurerm-vnet/issues/152)) ([6bd48ce](https://github.com/Coalfire-CF/terraform-azurerm-vnet/commit/6bd48ce4e75fe194c7e9bb8bbaa40c83a1833e84))
+
 ## [3.1.0](https://github.com/Coalfire-CF/terraform-azurerm-vnet/compare/v3.0.0...v3.1.0) (2026-10-21)
 
 
